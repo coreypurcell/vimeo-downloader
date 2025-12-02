@@ -1,0 +1,6 @@
+vimeo_downloads/
+*.mp4
+cookies.txt
+.env
+*.log
+.DS_Store
